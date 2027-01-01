@@ -11,10 +11,5 @@ class Solution(object):
             maxi=max(num,maxi)
             if num<0:
                 num=0
-            #if num>0:
-                #maxi=max(num,maxi)
-            #else:
-                
-                #num=0
-                #maxi=nums[i]
+            
         return maxi
