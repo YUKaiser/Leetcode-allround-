@@ -4,12 +4,17 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        total=0
-        maxi=float('-inf')
+        maxi=nums[0]
+        num=0
         for i in range(len(nums)):
-            total+=nums[i]
-            maxi=max(maxi,total)
-            if total<0:
-                total=0
-            
+            num+=nums[i]
+            maxi=max(num,maxi)
+            if num<0:
+                num=0
+            #if num>0:
+                #maxi=max(num,maxi)
+            #else:
+                
+                #num=0
+                #maxi=nums[i]
         return maxi
