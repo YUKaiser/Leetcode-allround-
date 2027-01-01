@@ -6,12 +6,12 @@ class Solution(object):
         """
         res=[]
         dicta={}
-        k=set(nums)
+        a=len(nums)//3
         for i in range(len(nums)):
             dicta[nums[i]]=dicta.get(nums[i],0)+1
-        a=len(nums)//3
-        for num in k:
-            if dicta[num]>a:
-                res.append(num)
+            if dicta[nums[i]]>a and nums[i] not in res:
+                res.append(nums[i])
+        
+      
         return res
 
