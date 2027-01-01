@@ -4,11 +4,15 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        nums.sort()
-        s=set(nums)
-        maxi=0
-        for num in s:
-            if nums.count(num)>maxi:
-                maxi=nums.count(num)
-                a=num
-        return a
+        candidate=nums[0]
+        count=0
+        for i in range(len(nums)):
+            if count==0:
+                candidate=nums[i]
+            if nums[i]==candidate:
+                count+=1
+            else:
+                count-=1
+        return candidate
+
+            
